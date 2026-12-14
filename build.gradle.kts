@@ -3,17 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-android {
-    namespace = "com.regainshield.app"
-    compileSdk = 35
 
-    defaultConfig {
-        applicationId = "com.regainshield.app"
-        minSdk = 26
-        targetSdk = 35
-        versionCode = 2
-        versionName = "2.0.0"
-    }
 
     buildTypes {
         release {
